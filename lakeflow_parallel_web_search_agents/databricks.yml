@@ -19,7 +19,7 @@ variables:
 
 # Workspace configuration
 workspace:
-  host: https://dbc-08fc9045-faef.cloud.databricks.com/
+  host: https://<your-workspace>.cloud.databricks.com/
 
 # Target environments
 targets:
@@ -27,7 +27,7 @@ targets:
     mode: development
     default: true
     workspace:
-      host: https://dbc-08fc9045-faef.cloud.databricks.com/
+      host: https://<your-workspace>.cloud.databricks.com/
     variables:
       catalog_name: this_is_for_tahir_only
       schema_name: robocars
@@ -35,7 +35,7 @@ targets:
   prod:
     mode: production
     workspace:
-      host: https://dbc-08fc9045-faef.cloud.databricks.com/
+      host: https://<your-workspace>.cloud.databricks.com/
       # Uncomment and set the root path for production deployments
       # root_path: /Workspace/Production/lakeflow_parallel_web_search_agents
     variables:
